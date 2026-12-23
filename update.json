@@ -1,16 +1,1 @@
-{
-  "versionCode": 90,
-  "versionName": "2.79",
-  "mandatory": false,
-  "storeUrl": "https://t.me/rmofff",
-  "notes_ar": [
-    "أضواء السيارة تتحرك مع دميات الأنوار مباشرة أثناء التحريك وأنت مشغّل النور عشان توزنها.",
-    "إصلاح كراش تصدير سيارة DAE إلى DFF حتى بدون تعديل: التصدير يبني هيكلة GTA SA ودميات وكولجن حول القطع.",
-    "خانة القطع تتمرير يمين ويسار، والاسم الطويل يظهر كاملًا بدون قص، والعين ثابتة ظاهرة."
-  ],
-  "notes_en": [
-    "Car lights move live with the light dummies while dragging with lights on, so you can align them.",
-    "Fixed DAE car export to DFF crashing even with no edits: export builds a GTA SA hierarchy with dummies and collision around the parts.",
-    "Parts panel scrolls left/right, long names show in full, and the eye stays visible."
-  ]
-}
+{"mandatory":false,"notes_ar":["إزالة التصحيح التلقائي من تصدير سيارة DFF: ملف سيارتك الأصلي يبقى مثل ما هو بهيكلته ودمياته وكولجنه، وتعديلاتك بس تنرقّع داخله بدون إعادة بناء هيكلة تكرّش اللعبة.","بناء هيكلة GTA SA باقي بس للصيغ الثانية مثل DAE وOBJ وGLB لأن ما عندها هيكلة GTA أصلًا."],"notes_en":["Removed auto-correction from DFF car export: your original file stays exactly as it is — hierarchy, dummies and collision — with only your edits patched inside it, no hierarchy rebuild to crash the game.","GTA SA hierarchy building remains only for other formats like DAE, OBJ and GLB, which have no GTA hierarchy to preserve."],"storeUrl":"https://t.me/rmofff","versionCode":91,"versionName":"2.80"}
