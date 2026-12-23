@@ -1,12 +1,12 @@
 {
-  "versionCode": 93,
-  "versionName": "2.82",
+  "versionCode": 106,
+  "versionName": "2.95",
   "mandatory": false,
   "storeUrl": "https://t.me/rmofff",
   "notes_ar": [
-    "شلنا كل الإصلاح والحذف التلقائي: البرنامج ما عاد يخفي قطع _dam أو المكررة، ولا يشيل مثلثات مكررة، ولا يخفي مربعات الكولجن عند فتح DAE، ولا يحذف قطعًا مساعدة أو كفرات زائدة عند التصدير أو التحويل. كل قطعة تبقى كما هي بالضبط حتى التالفة والفارغة والمكررة، وأدوات الإصلاح اليدوية تشتغل بس إذا ضغطتها بنفسك. حذف الكفرات الزائدة بالتحويل صار خيارًا تأشّره بنفسك وافتراضيه الإبقاء."
+    "ميزة جديدة: استبدال القطع مثل زملودر — افتح سيارتين جنب بعض، علّم على قطعة أو أكثر من سيارتك واختر السيارة المصدر، فتنضبط القطع المقابلة بالاسم تلقائيًا وتقدر تغيّرها يدويًا، وبضغطة وحدة تستبدلها كلها مع بقاء مكان القطعة ودميها واسمها، وخيار متريلات المصدر أو إبقاء متريلات قطعتك، والتراجع يرجّع كل شيء."
   ],
   "notes_en": [
-    "Removed all automatic repair/deletion: the app no longer hides _dam or duplicate parts, deletes duplicate triangles, hides collider boxes on DAE import, or drops helper parts / extra wheels on export or conversion. Every part stays exactly as it is, damaged, empty or duplicate included; manual repair tools run only when you press them. Dropping extra wheels in conversion is now an explicit checkbox, defaulting to keep."
+    "New: Replace Parts like ZModeler — open two cars side by side, tick one or many parts on your car and pick the source car; matching parts are found by name automatically and can be changed manually, then one press replaces them all, keeping each part's place, dummy and name, with source materials or your part's materials, and Undo restores everything."
   ]
 }
