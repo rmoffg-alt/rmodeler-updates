@@ -1,1 +1,12 @@
-{"mandatory":false,"notes_ar":["إصلاح تنبيه التحديث: مهلة فحص أطول (15 ثانية) مع إعادة محاولة ثانية وكسر كاش، عشان يوصل التنبيه حتى على إنترنت ضعيف.","زر «فحص التحديث» جديد في الإعدادات وحول التطبيق: يفحص فورًا ويقولك بوضوح إذا فيه تحديث أو أنت على أحدث نسخة أو تعذر الاتصال.","إصلاح رقم النسخة الظاهر أعلى الشاشة: كان عالقًا على v2.74."],"notes_en":["Update notification fixed: longer check timeout (15s) with a second retry and cache-busting, so the alert arrives even on weak internet.","New Check for update button in Settings and About: checks immediately and clearly says if an update exists, you are up to date, or the connection failed.","Fixed the version number shown at the top, stuck at v2.74."],"storeUrl":"https://t.me/rmofff","versionCode":92,"versionName":"2.81"}
+{
+  "versionCode": 93,
+  "versionName": "2.82",
+  "mandatory": false,
+  "storeUrl": "https://t.me/rmofff",
+  "notes_ar": [
+    "شلنا كل الإصلاح والحذف التلقائي: البرنامج ما عاد يخفي قطع _dam أو المكررة، ولا يشيل مثلثات مكررة، ولا يخفي مربعات الكولجن عند فتح DAE، ولا يحذف قطعًا مساعدة أو كفرات زائدة عند التصدير أو التحويل. كل قطعة تبقى كما هي بالضبط حتى التالفة والفارغة والمكررة، وأدوات الإصلاح اليدوية تشتغل بس إذا ضغطتها بنفسك. حذف الكفرات الزائدة بالتحويل صار خيارًا تأشّره بنفسك وافتراضيه الإبقاء."
+  ],
+  "notes_en": [
+    "Removed all automatic repair/deletion: the app no longer hides _dam or duplicate parts, deletes duplicate triangles, hides collider boxes on DAE import, or drops helper parts / extra wheels on export or conversion. Every part stays exactly as it is, damaged, empty or duplicate included; manual repair tools run only when you press them. Dropping extra wheels in conversion is now an explicit checkbox, defaulting to keep."
+  ]
+}
