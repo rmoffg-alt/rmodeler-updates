@@ -1,0 +1,16 @@
+{
+  "versionCode": 81,
+  "versionName": "2.70",
+  "mandatory": false,
+  "storeUrl": "",
+  "notes_ar": [
+    "إصلاح تجميد أول النحت وأثناء السحب عبر القطع",
+    "تراجع أخف بعد النحت، والضغطة على فراغ ما تمسح الإعادة",
+    "القرص وسط النحت ينهي الضربة نظيفًا، وسلايدر قوة الفرشاة بالماوس يتحرك بدون نحت خلفه"
+  ],
+  "notes_en": [
+    "Fixed sculpt-entry and cross-part drag freezes",
+    "Lighter sculpt undo; tapping empty space keeps Redo",
+    "Pinch mid-stroke ends cleanly; mouse drag on brush-strength slider moves the slider"
+  ]
+}
