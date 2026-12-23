@@ -1,16 +1,16 @@
 {
-  "versionCode": 81,
-  "versionName": "2.70",
+  "versionCode": 90,
+  "versionName": "2.79",
   "mandatory": false,
-  "storeUrl": "",
+  "storeUrl": "https://t.me/rmofff",
   "notes_ar": [
-    "إصلاح تجميد أول النحت وأثناء السحب عبر القطع",
-    "تراجع أخف بعد النحت، والضغطة على فراغ ما تمسح الإعادة",
-    "القرص وسط النحت ينهي الضربة نظيفًا، وسلايدر قوة الفرشاة بالماوس يتحرك بدون نحت خلفه"
+    "أضواء السيارة تتحرك مع دميات الأنوار مباشرة أثناء التحريك وأنت مشغّل النور عشان توزنها.",
+    "إصلاح كراش تصدير سيارة DAE إلى DFF حتى بدون تعديل: التصدير يبني هيكلة GTA SA ودميات وكولجن حول القطع.",
+    "خانة القطع تتمرير يمين ويسار، والاسم الطويل يظهر كاملًا بدون قص، والعين ثابتة ظاهرة."
   ],
   "notes_en": [
-    "Fixed sculpt-entry and cross-part drag freezes",
-    "Lighter sculpt undo; tapping empty space keeps Redo",
-    "Pinch mid-stroke ends cleanly; mouse drag on brush-strength slider moves the slider"
+    "Car lights move live with the light dummies while dragging with lights on, so you can align them.",
+    "Fixed DAE car export to DFF crashing even with no edits: export builds a GTA SA hierarchy with dummies and collision around the parts.",
+    "Parts panel scrolls left/right, long names show in full, and the eye stays visible."
   ]
 }
