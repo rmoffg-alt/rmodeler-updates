@@ -1,12 +1,1 @@
-{
-  "versionCode": 106,
-  "versionName": "2.95",
-  "mandatory": false,
-  "storeUrl": "https://t.me/rmofff",
-  "notes_ar": [
-    "ميزة جديدة: استبدال القطع مثل زملودر — افتح سيارتين جنب بعض، علّم على قطعة أو أكثر من سيارتك واختر السيارة المصدر، فتنضبط القطع المقابلة بالاسم تلقائيًا وتقدر تغيّرها يدويًا، وبضغطة وحدة تستبدلها كلها مع بقاء مكان القطعة ودميها واسمها، وخيار متريلات المصدر أو إبقاء متريلات قطعتك، والتراجع يرجّع كل شيء."
-  ],
-  "notes_en": [
-    "New: Replace Parts like ZModeler — open two cars side by side, tick one or many parts on your car and pick the source car; matching parts are found by name automatically and can be changed manually, then one press replaces them all, keeping each part's place, dummy and name, with source materials or your part's materials, and Undo restores everything."
-  ]
-}
+{"mandatory":false,"notes_ar":["محاور التحريك والتدوير والتكبير صارت دقيقة وتجلس على القطعة المحددة مباشرة بمركز حدودها، وتتبعها أثناء التعديل باللمس والماوس. التدوير صار بحلقات حول القطعة تتبع إصبعك، والتحريك يمشي مع إصبعك بنفس المقدار على الشاشة، وتحديد عدة قطع أو وجوه يحرّك المحور لمركزها كلها.","شلت كل النصوص اللي تذكر برامج ثانية من الواجهة.","حماية الكود: نسخة التطبيق صارت مصغّرة ومعتّمة حتى ما ينسرق شغل التطبيق بسهولة."],"notes_en":["Move, rotate and scale gizmos are now precise and sit directly on the selected part at its bounds centre, following it while you edit by touch or mouse. Rotation uses rings around the part that follow your finger, movement tracks your finger 1:1 on screen, and multi-part or face selection centres the gizmo on the whole selection.","Removed every interface text naming other programs.","Code protection: the shipped app is now minified and obfuscated so its work is not easily stolen."],"storeUrl":"https://t.me/rmofff","versionCode":126,"versionName":"3.05"}
