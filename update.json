@@ -1,18 +1,18 @@
 {
-  "versionCode": 139,
-  "versionName": "3.16",
+  "versionCode": 141,
+  "versionName": "3.18",
   "mandatory": false,
-  "storeUrl": "https://t.me/rmofff",
+  "storeUrl": "https://github.com/rmoffg-alt/rmodeler-updates/releases/download/v3.18/RModeler.apk",
   "notes_ar": [
-    "إصلاح تداخل الحروف العربية وعداد إحصائيات مثل بلندر مع زر بالإعدادات يخفيه ويظهره.",
-    "إصلاح الحفظ: إذا رفض الجوال الكتابة المباشرة يفتح منتقي حفظ النظام بنفس الاسم.",
-    "إصلاح مربعات الأنوار عرضًا فقط دون تغيير ملفك أو عدد مثلثاته.",
-    "حمّل التحديث من قناة تليجرام."
+    "فتح ملفات RPF حق GTA V مع بحث فوري وفتح YFT/YTD مباشرة واستخراج واستبدال وإعادة حزم.",
+    "فتح الأرشيفات الكبيرة بذاكرة أخف، ودعم GLB المضغوط Draco.",
+    "ملفات اللعبة الأصلية المشفرة ما تنفتح.",
+    "تنبيه مهم: احذف النسخة القديمة أولًا ثم ثبت هذه."
   ],
   "notes_en": [
-    "Arabic label overlap fixed; Blender-style statistics overlay with a Settings hide/show switch.",
-    "Save fixed: if direct writing is refused, the system save picker opens with the same name.",
-    "Lamp squares fixed for display only, without changing your file or triangle count.",
-    "Get the update from the Telegram channel."
+    "Open GTA V RPF files with instant search, open YFT/YTD directly, and extract, replace, and repack.",
+    "Open large archives with less memory, and support Draco-compressed GLB.",
+    "Encrypted original game files cannot be opened.",
+    "Important: uninstall the old version first, then install this one."
   ]
 }
