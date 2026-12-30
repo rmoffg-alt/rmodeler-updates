@@ -1,18 +1,18 @@
 {
-  "versionCode": 141,
-  "versionName": "3.18",
+  "versionCode": 142,
+  "versionName": "3.19",
   "mandatory": false,
-  "storeUrl": "https://github.com/rmoffg-alt/rmodeler-updates/releases/download/v3.18/RModeler.apk",
+  "storeUrl": "https://github.com/rmoffg-alt/rmodeler-updates/releases/download/v3.19/RModeler.apk",
   "notes_ar": [
+    "إصلاح الواجهة (كانت تظهر واجهة قديمة).",
     "فتح ملفات RPF حق GTA V مع بحث فوري وفتح YFT/YTD مباشرة واستخراج واستبدال وإعادة حزم.",
-    "فتح الأرشيفات الكبيرة بذاكرة أخف، ودعم GLB المضغوط Draco.",
-    "ملفات اللعبة الأصلية المشفرة ما تنفتح.",
+    "دعم GLB المضغوط Draco.",
     "تنبيه مهم: احذف النسخة القديمة أولًا ثم ثبت هذه."
   ],
   "notes_en": [
+    "Fixed the interface (an old interface was showing).",
     "Open GTA V RPF files with instant search, open YFT/YTD directly, and extract, replace, and repack.",
-    "Open large archives with less memory, and support Draco-compressed GLB.",
-    "Encrypted original game files cannot be opened.",
+    "Support for Draco-compressed GLB.",
     "Important: uninstall the old version first, then install this one."
   ]
 }
